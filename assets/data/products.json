@@ -1,0 +1,153 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-4a5b-9c8d-7e6f5a4b3c2d",
+    "category_id": "c1e8a3b0-4a2f-4b3d-8c6d-9e7f5a2b1c3d",
+    "name": "iPhone 15 Pro Max",
+    "slug": "iphone-15-pro-max",
+    "sku": "APL-IP15PM-256GB",
+    "price": 24999000,
+    "stock": 45,
+    "description": "iPhone 15 Pro Max. Forged in titanium and featuring the groundbreaking A17 Pro chip, a customizable Action button, and the most powerful iPhone camera system ever.",
+    "variants": {
+      "colors": [
+        "Natural Titanium",
+        "Blue Titanium",
+        "White Titanium",
+        "Black Titanium"
+      ],
+      "storage": ["256GB", "512GB", "1TB"]
+    },
+    "specs": {
+      "display": "6.7-inch Super Retina XDR display",
+      "chip": "A17 Pro chip",
+      "camera": "48MP Main | 12MP Ultra Wide | 12MP 5x Telephoto",
+      "battery": "Up to 29 hours video playback",
+      "connectivity": "USB-C, 5G, Wi-Fi 6E"
+    },
+    "images": [
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/iphone-15-pro-max-natural-titanium-select?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1693081546298",
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/iphone-15-pro-max-blue-titanium-select?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1693081546298"
+    ],
+    "rating": 4.8,
+    "is_active": true,
+    "created_at": "2024-01-10T09:15:00Z",
+    "updated_at": "2024-01-10T09:15:00Z"
+  },
+  {
+    "id": "b2c3d4e5-f6a7-5b6c-0d9e-8f7g6b5c4d3e",
+    "category_id": "d2f9b4c1-5b3g-5c4e-9d7e-0f8g6b3c2d4e",
+    "name": "iPad Pro M4",
+    "slug": "ipad-pro-m4",
+    "sku": "APL-IPADPRO11-256",
+    "price": 19999000,
+    "stock": 28,
+    "description": "The thinnest Apple product ever. Supercharged by the M4 chip. Designed for the ultimate iPad experience.",
+    "variants": {
+      "colors": ["Space Black", "Silver"],
+      "storage": ["256GB", "512GB", "1TB", "2TB"],
+      "display": ["11-inch", "13-inch"]
+    },
+    "specs": {
+      "display": "Ultra Retina XDR display with tandem OLED",
+      "chip": "M4 chip with 10-core CPU",
+      "camera": "12MP Ultra Wide front camera | LiDAR Scanner",
+      "battery": "Up to 10 hours web surfing on Wi-Fi",
+      "connectivity": "Wi-Fi 6E, 5G, Thunderbolt / USB 4"
+    },
+    "images": [
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/ipad-pro-13-select-space-black-202410?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1727200183943",
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/ipad-pro-13-select-silver-202410?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1727200183850"
+    ],
+    "rating": 4.9,
+    "is_active": true,
+    "created_at": "2024-01-12T11:20:00Z",
+    "updated_at": "2024-01-12T11:20:00Z"
+  },
+  {
+    "id": "c3d4e5f6-a7b8-6c7d-1e0f-9g8h7c6d5e4f",
+    "category_id": "e3g0c5d2-6c4h-6d5f-0e8f-1g9h7c4d3e5f",
+    "name": "MacBook Air M3",
+    "slug": "macbook-air-m3",
+    "sku": "APL-MBAM3-13-8C",
+    "price": 17999000,
+    "stock": 35,
+    "description": "Supercharged by the M3 chip. The world's best laptop for AI. Now in 13-inch and 15-inch sizes.",
+    "variants": {
+      "colors": ["Midnight", "Starlight", "Space Gray", "Silver"],
+      "storage": ["256GB", "512GB", "1TB", "2TB"],
+      "memory": ["8GB", "16GB", "24GB"]
+    },
+    "specs": {
+      "display": "13.6-inch Liquid Retina display",
+      "chip": "Apple M3 chip with 8-core CPU",
+      "memory": "8GB unified memory",
+      "battery": "Up to 18 hours battery life",
+      "ports": "MagSafe 3 charging, Two Thunderbolt / USB 4 ports"
+    },
+    "images": [
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/macbook-air-13-m3-midnight-select-202403?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1708367266758",
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/macbook-air-13-m3-starlight-select-202403?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1708367266758"
+    ],
+    "rating": 4.7,
+    "is_active": true,
+    "created_at": "2024-01-08T14:45:00Z",
+    "updated_at": "2024-01-08T14:45:00Z"
+  },
+  {
+    "id": "d4e5f6a7-b8c9-7d8e-2f1g-0h9i8d7e6f5g",
+    "category_id": "f4h1d6e3-7d5i-7e6g-1f9g-2h0i8d5e4f6g",
+    "name": "Apple Watch Ultra 2",
+    "slug": "apple-watch-ultra-2",
+    "sku": "APL-AWU2-49MM",
+    "price": 12999000,
+    "stock": 22,
+    "description": "The most rugged and capable Apple Watch. Built for endurance, adventure, and exploration.",
+    "variants": {
+      "colors": ["Titanium Case"],
+      "band": ["Trail Loop", "Alpine Loop", "Ocean Band"]
+    },
+    "specs": {
+      "display": "Always-On Retina LTPO OLED display",
+      "chip": "Apple S9 SiP",
+      "features": "Depth gauge, Dual-frequency GPS, 86-decibel siren",
+      "battery": "Up to 36 hours normal use",
+      "water_resistance": "WR100, EN13319, dive computer"
+    },
+    "images": [
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/watch-ultra2-202409?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1724194970003",
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/watch-ultra2-202409-alpine-loop?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1724194970003"
+    ],
+    "rating": 4.8,
+    "is_active": true,
+    "created_at": "2024-01-05T16:30:00Z",
+    "updated_at": "2024-01-05T16:30:00Z"
+  },
+  {
+    "id": "e5f6a7b8-c9d0-8e9f-3g2h-1i0j9e8f7g6h",
+    "category_id": "g5i2e7f4-8e6j-8f7h-2g0h-3i1j9e6f5g7h",
+    "name": "AirPods Pro (2nd Gen)",
+    "slug": "airpods-pro-2nd-gen",
+    "sku": "APL-AIRPODSPRO2",
+    "price": 4999000,
+    "stock": 120,
+    "description": "Up to 2x more Active Noise Cancellation. Adaptive Audio. Personalized Volume. MagSafe Charging Case with USB-C.",
+    "variants": {
+      "colors": ["White"]
+    },
+    "specs": {
+      "noise_cancellation": "Up to 2x more Active Noise Cancellation",
+      "audio": "Adaptive Audio, Personalized Volume",
+      "battery": "Up to 6 hours listening time with ANC on",
+      "case": "MagSafe Charging Case with USB-C",
+      "features": "Conversation Awareness, Personalized Spatial Audio"
+    },
+    "images": [
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/airpods-pro-2nd-gen-hero-select-202409?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1723604395150",
+      "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/airpods-pro-2nd-gen-usbc-case-select-202409?wid=834&hei=1000&fmt=jpeg&qlt=90&.v=1723604395150"
+    ],
+    "rating": 4.6,
+    "is_active": true,
+    "created_at": "2024-01-03T13:10:00Z",
+    "updated_at": "2024-01-03T13:10:00Z"
+  }
+]

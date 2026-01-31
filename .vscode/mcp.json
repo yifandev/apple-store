@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "my-mcp-server-92c07c8d": {
+      "url": "https://mcp.supabase.com/mcp?project_ref=aqobmqctjaltfnzeihly&read_only=true&features=docs,database,debugging,account,development,storage",
+      "type": "http"
+    }
+  },
+  "inputs": []
+}

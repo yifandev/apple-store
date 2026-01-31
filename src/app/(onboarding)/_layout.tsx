@@ -1,0 +1,18 @@
+import { useTheme } from "@/src/providers/ThemeProvider";
+import { Stack } from "expo-router";
+import React from "react";
+
+export default function LayoutOnboarding() {
+  const { theme } = useTheme();
+  const isDarkMode = theme === "dark";
+  return (
+    <Stack
+      screenOptions={{
+        headerShown: false,
+        contentStyle: {
+          backgroundColor: isDarkMode ? "#000000" : "#FFFFFF",
+        },
+      }}
+    />
+  );
+}
